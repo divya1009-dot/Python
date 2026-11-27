@@ -1,0 +1,15 @@
+student_data = {
+"id1": {"name": "Sara", "class": "V", "subject_integration": "english, math, science"},
+"id2": {"name": "David", "class": "V", "subject_integration": "english, math, science"},
+"id3": {"name": "Sara", "class": "V", "subject_integration": "english, math, science"},
+"id4": {"name": "Surya", "class": "V", "subject_integration": "english, math, science"},
+}
+result={}
+seenkeys=[]
+for studentid,details in student_data.items():
+    unique_key=(details['name'], details['class'], details['subject_integration'])
+    if  unique_key not in seenkeys:
+        seenkeys.append(unique_key)
+        result[studentid]=details
+for k, v in result.items():
+    print(k,':',v)
