@@ -1,0 +1,21 @@
+snacks1={'chips', 'brownie', 'nachos', 'chips', 'cake', 'coke'}
+snacks2={'chips', 'chcolate', 'burger', 'chips', 'cake', 'coke'}
+print('snack box 1 : ', snacks1)
+print('snack box 2 : ',snacks2)
+snacks1.add('cookies')
+print('snack box 1 after adding cookies', snacks1)
+common_snacks=snacks1.intersection(snacks2)
+print('snacks in both boxes', common_snacks)
+import array as a
+snck_count=a.array('i'[2, 3, 5, 8, 4])
+snck_count.insert(0, 5)
+snck_count.append(5)
+count5=snck_count.count(5)
+print('the amount of times 5 appears in the count is ',count5,' times')
+snck_count.reverse()
+print('the count just got reversed',snck_count,'\n\n')
+print('=====SCHOOL SNACK SUMMARY=====')
+print("snack box 1   :",snacks1)
+print('snack box 2   :',snacks2)
+print('shared snacks :',common_snacks)
+print('snack count   :', snck_count)
